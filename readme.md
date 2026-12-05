@@ -2,6 +2,8 @@
 
 ## Instrucciones para ejecutar el proyecto
 
+Requisito: Node.js 20 o superior.
+
 1. Abrir la terminal
 2. Correr los siguientes comandos
    ```
